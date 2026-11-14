@@ -14,3 +14,5 @@ I am a Software Engineering graduate from Daffodil International University.
 - Git and GitHub
 - Python Basics
 - Data Engineering Fundamentals
+## Latest Progress
+Today I learned Git branching, commits, pushing changes, and creating pull requests.
