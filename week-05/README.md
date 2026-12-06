@@ -1,0 +1,1 @@
+`RetryingExtractor` inherits from `Extractor` so `Pipeline` can treat it like any source, while composing `self.inner` lets it add retry and backoff logic around any extractor. Yes—you can wrap a future `ApiExtractor` in `RetryingExtractor` without changing `Pipeline` or `ApiExtractor`.
